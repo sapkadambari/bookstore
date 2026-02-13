@@ -1,6 +1,6 @@
-ID,Title,Author_ID,createdAt,createdBy,modifiedAt,modifiedBy
-57648011-d5bb-436a-86d4-4b2b9d3815d3,Title-5764801,26895299-b820-484a-8db9-4f69a9ddfe72,2003-11-24T00:00:00.000Z,createdBy.3fk5d@example.net,2015-07-26T00:00:00.000Z,modifiedBy.3fk5d@example.org
-57648025-a6c5-4fb0-aff4-826459bd171d,Title-5764802,26895299-b820-484a-8db9-4f69a9ddfe72,2001-08-06T00:00:00.000Z,createdBy.3fk5e@example.net,2007-11-08T00:00:00.000Z,modifiedBy.3fk5e@example.org
-5764803d-033b-46b6-9b57-806c021afeb4,Title-5764803,26895299-b820-484a-8db9-4f69a9ddfe72,2003-08-28T00:00:00.000Z,createdBy.3fk5f@example.org,2002-04-18T00:00:00.000Z,modifiedBy.3fk5f@example.net
-57648041-c071-4563-a203-02dc21a6137b,Title-5764804,26895299-b820-484a-8db9-4f69a9ddfe72,2013-08-08T00:00:00.000Z,createdBy.3fk5g@example.com,2016-02-25T00:00:00.000Z,modifiedBy.3fk5g@example.com
-57648051-035d-484a-beca-5b7f2a569b18,Title-5764805,26895299-b820-484a-8db9-4f69a9ddfe72,2022-05-01T00:00:00.000Z,createdBy.3fk5h@example.com,2008-09-19T00:00:00.000Z,modifiedBy.3fk5h@example.com
+ID,title,Author_ID,genre,publishedAt,price,createdAt,createdBy,modifiedAt,modifiedBy
+29841750-7dac-40bd-b2fe-beb35dd57239,title-29841750,42089594-a63b-4f4c-a0ef-e526aa52c7f2,genre-29841750,2003-01-03,9412390.39,2000-07-30T00:00:00.000Z,createdBy.hrm1i@example.org,2000-07-04T00:00:00.000Z,modifiedBy.hrm1i@example.com
+29841751-2f0c-4355-a87b-9c767384ec83,title-29841751,42089594-a63b-4f4c-a0ef-e526aa52c7f2,genre-29841751,2008-04-22,1061626.63,2006-03-03T00:00:00.000Z,createdBy.hrm1j@example.net,2008-03-23T00:00:00.000Z,modifiedBy.hrm1j@example.org
+29841752-9f67-4494-94f1-b389f62d0160,title-29841752,42089594-a63b-4f4c-a0ef-e526aa52c7f2,genre-29841752,2001-01-09,8292000.05,2005-05-02T00:00:00.000Z,createdBy.hrm1k@example.net,2014-12-12T00:00:00.000Z,modifiedBy.hrm1k@example.org
+29841753-8043-40c3-a0f5-becd7717210d,title-29841753,42089594-a63b-4f4c-a0ef-e526aa52c7f2,genre-29841753,2000-05-22,9107294.9,2005-05-13T00:00:00.000Z,createdBy.hrm1l@example.org,2010-03-30T00:00:00.000Z,modifiedBy.hrm1l@example.com
+29841754-4167-49ac-b474-91312a81178d,title-29841754,42089594-a63b-4f4c-a0ef-e526aa52c7f2,genre-29841754,2000-01-07,9247675.21,2013-04-12T00:00:00.000Z,createdBy.hrm1m@example.com,2005-06-25T00:00:00.000Z,modifiedBy.hrm1m@example.net
